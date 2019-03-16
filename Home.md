@@ -4,4 +4,4 @@ The repository pattern is very useful in special when developing large scale app
 It allows you to implement the SOLID principles there for keeping your code easy to understand or change.
 
 * Basic CRUD operations
-* The Searchable trait
+* [Searchable Trait](https://github.com/bigpaulie/repository/wiki/The-Searchable-Trait)
