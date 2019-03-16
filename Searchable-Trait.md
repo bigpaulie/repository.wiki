@@ -1,4 +1,3 @@
-# Searchable Trait
 Use the Searchable trait to implement searching functionality into your repository, this will provide you the search method.
 
 ```php
